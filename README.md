@@ -8,4 +8,16 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0620-not-boring-movies](https://github.com/gaudvarun/leetcode/tree/master/0620-not-boring-movies) |
 | [1280-students-and-examinations](https://github.com/gaudvarun/leetcode/tree/master/1280-students-and-examinations) |
 | [1661-average-time-of-process-per-machine](https://github.com/gaudvarun/leetcode/tree/master/1661-average-time-of-process-per-machine) |
+## Linked List
+|  |
+| ------- |
+| [0002-add-two-numbers](https://github.com/gaudvarun/leetcode/tree/master/0002-add-two-numbers) |
+## Math
+|  |
+| ------- |
+| [0002-add-two-numbers](https://github.com/gaudvarun/leetcode/tree/master/0002-add-two-numbers) |
+## Recursion
+|  |
+| ------- |
+| [0002-add-two-numbers](https://github.com/gaudvarun/leetcode/tree/master/0002-add-two-numbers) |
 <!---LeetCode Topics End-->
