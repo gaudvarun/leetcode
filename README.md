@@ -4,6 +4,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Database
 |  |
 | ------- |
+| [0196-delete-duplicate-emails](https://github.com/gaudvarun/leetcode/tree/master/0196-delete-duplicate-emails) |
 | [0577-employee-bonus](https://github.com/gaudvarun/leetcode/tree/master/0577-employee-bonus) |
 | [0620-not-boring-movies](https://github.com/gaudvarun/leetcode/tree/master/0620-not-boring-movies) |
 | [1280-students-and-examinations](https://github.com/gaudvarun/leetcode/tree/master/1280-students-and-examinations) |
